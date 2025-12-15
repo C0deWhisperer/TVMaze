@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="AZURE_SQL_CONFIG.md" />
+    <File Path="Directory.Packages.props" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src\TVMaze.AppHost\TVMaze.AppHost.csproj" />
+    <Project Path="src\TVMaze.Data\TVMaze.Data.csproj" />
+    <Project Path="src\TVMaze.Scraper.Worker\TVMaze.Scraper.Worker.csproj" />
+    <Project Path="src\TVMaze.ServiceDefaults\TVMaze.ServiceDefaults.csproj" />
+    <Project Path="src\TVMaze.Shows.API\TVMaze.Shows.API.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests\TVMaze.Scraper.Worker.Tests\TVMaze.Scraper.Worker.Tests.csproj" />
+  </Folder>
+</Solution>

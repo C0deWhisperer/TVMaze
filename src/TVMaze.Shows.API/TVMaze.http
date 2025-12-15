@@ -1,0 +1,33 @@
+### TVMaze Shows API - HTTP Tests
+@baseUrl = http://localhost:5001
+@apiBase = {{baseUrl}}/api
+
+# Expected Response for Search (GET /api/shows/search?q=breaking):
+# HTTP/1.1 200 OK
+# Content-Type: application/json
+# [
+#   {
+#     "id": "12345678-1234-1234-1234-123456789012",
+#     "showId": 169,
+#     "name": "Breaking Bad",
+#     "summary": "Breaking Bad follows protagonist Walter White..."
+#   }
+# ]
+
+# Expected Response for Episodes (GET /api/shows/{id}/episodes):
+# HTTP/1.1 200 OK
+# Content-Type: application/json
+# [
+#   {
+#     "season": 1,
+#     "episode": 1,
+#     "title": "Pilot",
+#     "summary": "When an unassuming high school chemistry teacher..."
+#   },
+#   {
+#     "season": 1,
+#     "episode": 2,
+#     "title": "Cat's in the Bag...",
+#     "summary": "Walt and Jesse attempt to tie up loose ends..."
+#   }
+# ]
